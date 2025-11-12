@@ -1,0 +1,101 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+background-image: url(background.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+font-family: 'Tilt Neon', cursive;
+}
+
+.container{
+width: 70%;
+border-radius: 15px;
+background-color: rgba(0, 0, 0, 0.4);
+margin: auto;
+margin-top:  1em;
+padding-bottom: 2em;
+
+}
+
+.logo-container, .logo-text-container {
+    text-align: center;
+
+}
+
+.logo-text  {
+    color: #00f500;
+    font-size: 1em;
+
+}
+
+.logo {
+    width: 30%;
+    margin-top: 1.5em;
+
+}
+
+.bar-navigation-content {
+    margin: auto;
+    background-color: #00f500;
+    height: 2em;
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.bar-navigation {
+    margin: auto;
+}
+
+/*}
+section {
+    color: white;
+
+}*/
+
+.rent-section {
+    color: white;
+    width: 85%;
+    margin: auto;
+    margin-top: 1em;
+
+}
+
+.street, .charge-text {
+    font-size: 12px;
+
+
+}
+
+.charge {
+   height: 1em;
+
+}
+
+.charge.bike1 {
+    width: 40%;
+    background-color: #e5f500f5;
+
+
+}
+
+.charge.bike2 {
+    width: 80%;
+    background-color: #00f500;
+
+    
+}
+
+.charge.bike3 {
+    width: 20%;
+    background-color: #f51000;
+
+    margin-bottom: 2em;
+    }
+
+    
